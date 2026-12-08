@@ -12,7 +12,7 @@
     "media": { "type": "youtube", "src": "https://www.youtube.com/embed/N1h_T4km2tw?si=1GuEJ2xs1r8dHmZk", "title": "Lyrah demo" }, 
     "project-card-header": "../assets/images/lyrah.io.png",
     "links": [
-      { "label": "Live Project", "url": "https://lyrah.io/" },
+      { "label": "Live Project", "url": "https://ai.studio/apps/6d204dfd-698f-49ef-a971-34e34a4ff4b8?fullscreenApplet=true" },
       { "label": "Source Code", "url": "https://github.com/alissatroiano/lyra-demo/" }
     ]
   },
